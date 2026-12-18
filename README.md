@@ -85,3 +85,7 @@ GitHub: https://github.com/itmur-shourya
 ---
 
 *Medicine Reminder – Making medication management simple and organized.*
+<img width="317" height="657" alt="image" src="https://github.com/user-attachments/assets/b4bdcd23-0087-4085-884b-43b779b157f1" />
+<img width="306" height="658" alt="image" src="https://github.com/user-attachments/assets/264e3954-f548-4909-a255-28567f66f8f1" />
+<img width="320" height="652" alt="image" src="https://github.com/user-attachments/assets/c4379d35-6b88-4c78-8b3c-4cb57ba30f2f" />
+
